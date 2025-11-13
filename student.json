@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "age": 20,
+    "phone": "9876543210",
+    "branch": "Computer Science"
+  },
+  {
+    "name": "Sara Malik",
+    "age": 21,
+    "phone": "9123456780",
+    "branch": "Information Technology"
+  },
+  {
+    "name": "Rohan Verma",
+    "age": 19,
+    "phone": "9988776655",
+    "branch": "Mechanical Engineering"
+  },
+  {
+    "name": "Priya Nair",
+    "age": 22,
+    "phone": "9090909090",
+    "branch": "Electronics"
+  },
+  {
+    "name": "Kunal Das",
+    "age": 20,
+    "phone": "9812345678",
+    "branch": "Civil Engineering"
+  },
+  {
+    "name": "Meera Patel",
+    "age": 18,
+    "phone": "9001234567",
+    "branch": "Biotechnology"
+  },
+  {
+    "name": "Aditya Singh",
+    "age": 23,
+    "phone": "9505050505",
+    "branch": "Electrical Engineering"
+  },
+  {
+    "name": "Anjali Rao",
+    "age": 21,
+    "phone": "9701239876",
+    "branch": "Chemical Engineering"
+  },
+  {
+    "name": "Vikram Kapoor",
+    "age": 19,
+    "phone": "9654321987",
+    "branch": "Aerospace Engineering"
+  },
+  {
+    "name": "Neha Kaur",
+    "age": 20,
+    "phone": "9998887776",
+    "branch": "Computer Science"
+  }
+]
